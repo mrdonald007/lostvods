@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Request a takedown
+    url: https://example.org/takedown.html
+    about: Want something removed? Please use the takedown page, not a public issue.

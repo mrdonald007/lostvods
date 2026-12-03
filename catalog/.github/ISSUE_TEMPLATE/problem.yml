@@ -1,0 +1,18 @@
+name: Problem with a file
+description: A broken file, wrong information, or a playback problem.
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the file
+      placeholder: https://files.example.org/example/twitch-vods/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+    validations:
+      required: true

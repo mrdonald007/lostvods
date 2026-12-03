@@ -1,0 +1,19 @@
+{
+  "types": {
+    "twitch-vods": "Full Twitch broadcasts (past broadcasts)",
+    "youtube": "Videos uploaded to YouTube",
+    "clips": "Short clips and highlights",
+    "tournaments": "Tournament and esports broadcasts"
+  },
+  "collections": {
+    "example": {
+      "name": "Example",
+      "description": "Who this collection is about, in one line.",
+      "types": [
+        "twitch-vods",
+        "youtube",
+        "clips"
+      ]
+    }
+  }
+}

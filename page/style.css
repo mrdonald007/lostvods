@@ -1,0 +1,34 @@
+/* Site styles. Deliberately plain: a title, a few lists of links, a footer. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --text: #1f2328; --muted: #6b7280; --line: #e5e7eb; --accent: #2563eb;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1115; --text: #e6e8eb; --muted: #9aa3af; --line: #262b35; --accent: #60a5fa; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 680px; margin: 0 auto; padding: 56px 20px 0; min-height: 100vh; display: flex; flex-direction: column; }
+
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 10px; }
+h1.title { display: flex; align-items: center; gap: 12px; font-size: 34px; font-weight: 400; line-height: 1.2; margin: 0; }
+h1.title img { width: 34px; height: 34px; }
+h1.title a { color: inherit; display: inline-flex; align-items: center; gap: 12px; }
+h1.title a:hover { text-decoration: none; }
+.lead { color: var(--muted); margin: 0 0 8px; }
+
+h2 { font-size: 19px; font-weight: 400; margin: 32px 0 6px; }
+.github { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; color: var(--muted);
+  padding: 5px 11px; border: 1px solid var(--line); border-radius: 8px; white-space: nowrap; }
+.github:hover { color: var(--text); text-decoration: none; }
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 22px; }
+li { margin: 4px 0; }
+.note { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+
+footer.site { margin-top: auto; padding: 48px 0 32px; color: var(--muted); font-size: 14px; }
+footer.site p { margin: 0 0 4px; }
+footer.site a { color: var(--muted); text-decoration: underline; }

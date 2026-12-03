@@ -1,0 +1,24 @@
+name: Missing video
+description: A stream or video that should be in the archive but isn't.
+title: "Missing: "
+labels: ["missing"]
+body:
+  - type: input
+    id: collection
+    attributes:
+      label: Who is it about?
+      placeholder: Example
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date (as close as you know)
+      placeholder: 2016-05-01, or "summer 2014"
+  - type: textarea
+    id: details
+    attributes:
+      label: What is it?
+      description: Title, what happened in it, where it used to be (link if you have one).
+    validations:
+      required: true

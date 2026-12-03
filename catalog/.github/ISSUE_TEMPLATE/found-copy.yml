@@ -1,0 +1,22 @@
+name: I have a copy
+description: You have a copy of a video that's missing or damaged in the archive.
+title: "Copy available: "
+labels: ["found-copy"]
+body:
+  - type: textarea
+    id: video
+    attributes:
+      label: Which video?
+      description: Title and date, or a link to its catalog entry or a "Missing" issue.
+    validations:
+      required: true
+  - type: textarea
+    id: copy
+    attributes:
+      label: About your copy
+      description: Where it came from, file size, resolution, and whether it's complete.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Please don't attach the video here. We'll reply to arrange the transfer.
